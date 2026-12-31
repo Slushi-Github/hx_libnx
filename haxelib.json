@@ -4,8 +4,8 @@
     "license": "MIT",
     "tags": ["haxe", "nintendo", "switch", "cpp", "binds", "bindings", "native"],
     "description": "Haxe/hxcpp @:native bindings for libnx (Nintendo Switch homebrew library)",
-    "version": "0.0.3",
-    "releasenote": "",
+    "version": "1.0.0",
+    "releasenote": "Added the 99% of the libnx bindings!",
     "contributors": ["Slushi"],
     "dependencies": {
     }

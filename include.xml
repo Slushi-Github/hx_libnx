@@ -3,11 +3,17 @@
 
     <files id="haxe">
         <compilerflag value="-I${DEVKITPRO}/libnx/include" if="nx"/>
+        <compilerflag value="-I${haxelib:hx_libnx}/extern" if="nx"/>
+        <compilerflag value="-include" if="nx"/>
+        <compilerflag value="sys/socket.h" if="nx"/>
         <compilerflag value="-lnx" if="nx"/>
     </files>
 
     <files id="__main__">
         <compilerflag value="-I${DEVKITPRO}/libnx/include" if="nx"/>
+        <compilerflag value="-I${haxelib:hx_libnx}/extern" if="nx"/>
+        <compilerflag value="-include" if="nx"/>
+        <compilerflag value="sys/socket.h" if="nx"/>
         <compilerflag value="-lnx" if="nx"/>
 
     </files>
